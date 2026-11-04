@@ -1,1 +1,1 @@
-# Alcance
+### Qué funcionalidades de la propuesta implementará y cuáles dejará fuera, con la razón. Deben ser suficientes para que el sistema tenga al menos tres áreas con variación o cambio frecuente.
