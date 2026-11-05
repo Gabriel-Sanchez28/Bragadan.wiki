@@ -6,5 +6,5 @@
 | Combos armados paso a paso | Implementar |  |
 | Distintos tipos de producto desde un menú configurable | Implementar |  |
 | Avisos automáticos a cocina, caja y mesero | Implementar |  |
-| Promociones por horario o por día | Implementar |  |
+| Promociones por horario o por día | Dejar fuera |  |
 | Cierre de caja y reporte de ventas | Dejar fuera | |
