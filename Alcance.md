@@ -2,7 +2,7 @@
 
 | Funcionalidad | Decisión | Justificación |
 |---|---|---|
-| Bebidas y platos con adiciones opcionales | Implementar |  |
+| Bebidas y platos con adiciones opcionales | Implementar | Permite personalizar productos y modificar el precio y descripción según los cambios aplicados |
 | Combos armados paso a paso | Implementar |  |
 | Distintos tipos de producto desde un menú configurable | Implementar |  |
 | Avisos automáticos a cocina, caja y mesero | Implementar |  |
