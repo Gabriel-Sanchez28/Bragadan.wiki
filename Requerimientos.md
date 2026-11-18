@@ -5,4 +5,4 @@
 |RF03|El sistema permite guardar los objetos registrados en una base de datos para ser consultados por otros usuarios
 |RNF01|El sistema debe tener los menús de consola claros y numerados, con opción de volver atrás.
 |RNF02|El sistema debe tener una interfaz clara e interactiva siendo sencilla para cualquier usuario
-|RNF03|
+|RNF03|El sistema debe estar hecho en Java, organizado en paquetes, con pruebas unitarias en las clases donde se aplica cada patrón y un README para compilar y ejecutar
