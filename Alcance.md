@@ -1,5 +1,3 @@
-### Qué funcionalidades de la propuesta implementará y cuáles dejará fuera, con la razón. Deben ser suficientes para que el sistema tenga al menos tres áreas con variación o cambio frecuente.
-
 | Funcionalidad | Decisión | Justificación |
 |---|---|---|
 | Bebidas y platos con adiciones opcionales | Implementar | Permite personalizar productos y modificar el precio y descripción según los cambios aplicados |
